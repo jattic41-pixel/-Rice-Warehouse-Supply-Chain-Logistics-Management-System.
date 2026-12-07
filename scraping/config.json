@@ -1,0 +1,24 @@
+{
+  "user_agent": "RiceRouteBot/1.0 (+https://riceroute.local/educational-project)",
+  "request_timeout_seconds": 6,
+  "min_request_interval_seconds": 2.0,
+  "cache_ttl_seconds": 3600,
+  "sources": [
+    {
+      "id": "rice_reference",
+      "kind": "html",
+      "title": "Rice Grain & Post-Harvest Reference",
+      "url": "https://en.wikipedia.org/wiki/Rice",
+      "robots_url": "https://en.wikipedia.org/robots.txt",
+      "terms_note": "CC BY-SA public encyclopedia; robots.txt checked before request."
+    },
+    {
+      "id": "india_food_transport_rss",
+      "kind": "rss",
+      "title": "PIB India Food, Consumer Affairs & Transport Bulletins",
+      "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+      "robots_url": "https://pib.gov.in/robots.txt",
+      "terms_note": "Public Government of India Press Information Bureau RSS feed; robots.txt checked."
+    }
+  ]
+}
